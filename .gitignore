@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+env/
+.env
+data/game.db
+data/logs/
+data/saves/
+*.log
